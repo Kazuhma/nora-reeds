@@ -15,12 +15,11 @@ python3 -m http.server 8000
 
 ## Assets
 
-`index.html` references two images in `assets/`:
+`index.html` references these images in `assets/`:
 
-- `assets/nora-reading.jpg` — full-bleed hero photo
-- `assets/album-between-the-pages.png` — album cover
-
-Drop those files in `assets/` (exported from the Claude Design project) and the page is complete.
+- `assets/nora-reading.webp` — full-bleed hero photo (`.jpg` is used for social link previews)
+- `assets/album-cover-01.webp` — *Between the Pages* album cover
+- `assets/album-cover-02.webp` — *Undone* EP cover
 
 ## Deploy (GitHub Pages)
 
